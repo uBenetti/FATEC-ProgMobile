@@ -80,14 +80,10 @@ Este repositório tem como objetivo:
   
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/o-pedrobenetti/)
 
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=125&section=footer&reversal=false&animation=blinking&color=000000" />
-</div>
-
 ---
 
 <p align="center">
   Desenvolvido durante a disciplina de <strong>Programação para Dispositivos Móveis</strong> 📱
 </p>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=125&section=footer&reversal=false&animation=blinking&color=000000" />
+</div>
