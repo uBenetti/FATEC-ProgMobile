@@ -1,3 +1,7 @@
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=125&section=header&reversal=false&animation=blinking&color=FF0000" />
+</div>
+
 # Programação para Dispositivos Móveis
 
 Repositório destinado ao armazenamento das **atividades, exercícios e projetos desenvolvidos durante a disciplina de Programação para Dispositivos Móveis**.
@@ -76,6 +80,10 @@ Este repositório tem como objetivo:
   
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/o-pedrobenetti/)
 
+</div>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=125&section=footer&reversal=false&animation=blinking&color=FF0000" />
 </div>
 
 ---
