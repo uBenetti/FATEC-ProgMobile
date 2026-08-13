@@ -3,13 +3,13 @@ import { View, Text, StyleSheet, Button, TextInput } from 'react-native';
 import {useState} from "react";
 
 export default function App() {
-  const [weight, setWeiht] = useState();
+  const [weight, setWeight] = useState();
   const [height, setHeight] = useState();
   var imc = weight / (height * height);
 
   const IMCcalculate = () => {
 
-    alert(IMC.toFixed(2));
+    alert(imc.toFixed(2));
   };
 
   return (
@@ -18,7 +18,7 @@ export default function App() {
         IMC
       </Text>
 
-      <TextInput style={style.campo} placeholder={"Weight..."} keyboardType="numeric" placeholderTextColor="#B0B0B0" value={weight} onChangeText={setWeiht}/>
+      <TextInput style={style.campo} placeholder={"Weight..."} keyboardType="numeric" placeholderTextColor="#B0B0B0" value={weight} onChangeText={setWeight}/>
 
       <TextInput style={style.campo} placeholder={"height..."} keyboardType="numeric" placeholderTextColor="#B0B0B0" value={height} onChangeText={setHeight}/>
 
