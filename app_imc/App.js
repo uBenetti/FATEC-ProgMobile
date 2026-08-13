@@ -1,0 +1,49 @@
+import { View, Text, StyleSheet, Button, TextInput } from 'react-native';
+
+import {useState} from "react";
+
+export default function App() {
+  const [weight, setWeiht] = useState();
+  const [height, setHeight] = useState();
+  var imc = weight / (height * height);
+
+  const IMCcalculate = () => {
+
+    alert(IMC.toFixed(2));
+  };
+
+  return (
+    <View style={style.app}>
+      <Text style={style.title}>IMC</Text>
+      <TextInput style={style.campo} placeholder={"Weight..."} keyboardType="numeric" value={weight} onChangeText={setWeiht}/>
+      <TextInput style={style.campo} placeholder={"height..."} keyboardType="numeric" value={height} onChangeText={setHeight}/>
+      <Button title="calculate" color="red" onPress={IMCcalculate}></Button>
+      <Text style={style.result}>{imc.toFixed(2)}</Text>
+    </View>
+  );
+}
+
+const style = StyleSheet.create({
+  title: {
+    fontSize: 50,
+    color: '#80EF80',
+    fontWeight: "bold"
+  },
+  result: {
+    fontSize: 75,
+    color: '#00A8FF',
+    fontWeight: "bold"
+
+  },
+  app:{
+    flex:1,
+    backgroundColor: "purple",
+    justifyContent:"center",
+    alignItems: "center",
+  },
+  campo:{
+    borderWidth: 2,
+    borderRadius: 30,
+    marginBottom: 10,
+  },
+});
