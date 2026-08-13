@@ -1,4 +1,4 @@
-# 📱 Programação para Dispositivos Móveis
+# Programação para Dispositivos Móveis
 
 Repositório destinado ao armazenamento das **atividades, exercícios e projetos desenvolvidos durante a disciplina de Programação para Dispositivos Móveis**.
 
@@ -6,27 +6,28 @@ Aqui serão reunidos os materiais produzidos ao longo do curso, servindo como re
 
 ---
 
-## 🎓 Sobre a disciplina
+## Sobre a disciplina
 
 A disciplina aborda conceitos e práticas relacionados ao desenvolvimento de aplicações para dispositivos móveis, explorando ferramentas, linguagens, frameworks e boas práticas de desenvolvimento.
 
-> 📚 **Curso:** Desenvolvimento de Software Multiplataforma  
-> 🏫 **Instituição:** FATEC Itaquera  
-> 📖 **Disciplina:** Programação para Dispositivos Móveis
+>  **Curso:** Desenvolvimento de Software Multiplataforma  
+>  **Instituição:** FATEC Itaquera  
+>  **Disciplina:** Programação para Dispositivos Móveis
 
 ---
 
-## 📂 Organização do repositório
+## Organização do repositório
 
 Os conteúdos estão organizados de acordo com as atividades e projetos desenvolvidos durante as aulas.
 
 ```text
-📦 Programacao-Dispositivos-Moveis
+📦 FATEC-ProgMobile
 ├── 📁 atividade-01/
 ├── 📁 atividade-02/
 ├── 📁 atividade-03/
 ├── 📁 projeto-01/
 ├── 📁 projeto-02/
+├── 📄 .gitignore
 └── 📄 README.md
 ```
 
@@ -35,22 +36,22 @@ A estrutura poderá ser alterada conforme o andamento da disciplina e a quantida
 ---
 
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 As tecnologias utilizadas podem variar de acordo com cada atividade ou projeto.
 
 Entre elas:
 
-- 📱 Desenvolvimento mobile
-- 💻 Linguagens de programação abordadas na disciplina
-- 🔧 Frameworks e SDKs
-- 🗄️ Bancos de dados
-- 🔗 APIs e serviços externos
-- 🧰 Ferramentas de desenvolvimento
+-  Desenvolvimento mobile
+-  Linguagens de programação abordadas na disciplina
+-  Frameworks e SDKs
+-  Bancos de dados
+-  APIs e serviços externos
+-  Ferramentas de desenvolvimento
 
 ---
 
-## 📌 Objetivo
+## Objetivo
 
 Este repositório tem como objetivo:
 
@@ -62,13 +63,20 @@ Este repositório tem como objetivo:
 
 ---
 
-## 👨‍💻 Autor
+##  Autor
+<div align="center">
 
-**Pedro Benetti**
+  **Pedro Benetti**
+  
+  Estudante de **Desenvolvimento de Software Multiplataforma — FATEC Itaquera**.
+  
+  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/o.pedrobenetti)
+  
+  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrobenetti587@gmail.com)
+  
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/o-pedrobenetti/)
 
-Estudante de **Desenvolvimento de Software Multiplataforma — FATEC Itaquera**.
-
-[![GitHub](https://img.shields.io/badge/GitHub-uBenetti-181717?style=for-the-badge&logo=github)](https://github.com/uBenetti)
+</div>
 
 ---
 
