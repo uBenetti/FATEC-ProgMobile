@@ -34,18 +34,6 @@ A estrutura poderá ser alterada conforme o andamento da disciplina e a quantida
 
 ---
 
-## 🚀 Projetos e atividades
-
-| Atividade | Descrição | Status |
-|---|---|---|
-| 📝 Atividade 01 | — | 🔄 Em andamento |
-| 📝 Atividade 02 | — | ⏳ Pendente |
-| 📝 Atividade 03 | — | ⏳ Pendente |
-| 🚀 Projeto 01 | — | ⏳ Pendente |
-
-> A tabela será atualizada conforme novas atividades forem desenvolvidas.
-
----
 
 ## 🛠️ Tecnologias
 
