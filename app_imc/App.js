@@ -14,11 +14,21 @@ export default function App() {
 
   return (
     <View style={style.app}>
-      <Text style={style.title}>IMC</Text>
-      <TextInput style={style.campo} placeholder={"Weight..."} keyboardType="numeric" value={weight} onChangeText={setWeiht}/>
-      <TextInput style={style.campo} placeholder={"height..."} keyboardType="numeric" value={height} onChangeText={setHeight}/>
-      <Button title="calculate" color="red" onPress={IMCcalculate}></Button>
-      <Text style={style.result}>{imc.toFixed(2)}</Text>
+      <Text style={style.title}>
+        IMC
+      </Text>
+
+      <TextInput style={style.campo} placeholder={"Weight..."} keyboardType="numeric" placeholderTextColor="#B0B0B0" value={weight} onChangeText={setWeiht}/>
+
+      <TextInput style={style.campo} placeholder={"height..."} keyboardType="numeric" placeholderTextColor="#B0B0B0" value={height} onChangeText={setHeight}/>
+
+      <Button title="calculate" color="red" onPress={IMCcalculate}>
+      
+      </Button>
+
+      <Text style={style.result}>
+        {imc.toFixed(2)}
+      </Text>
     </View>
   );
 }
@@ -31,19 +41,24 @@ const style = StyleSheet.create({
   },
   result: {
     fontSize: 75,
-    color: '#00A8FF',
+    color: 'blue',
     fontWeight: "bold"
 
   },
   app:{
     flex:1,
-    backgroundColor: "purple",
+    backgroundColor: "#A47DAB",
     justifyContent:"center",
     alignItems: "center",
   },
   campo:{
+    width: 200,
+    height: 30,
+    backgroundColor: "#FFFFFF",
     borderWidth: 2,
     borderRadius: 30,
     marginBottom: 10,
+    paddingHorizontal: 15,
+    fontStyle: "italic",
   },
 });
