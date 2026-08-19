@@ -5,18 +5,20 @@ import {useState} from "react";
 export default function App() {
   const [weight, setWeight] = useState();
   const [height, setHeight] = useState();
+  const [name, setName] = useState();
   var imc = weight / (height * height);
 
   const IMCcalculate = () => {
-
-    alert(imc.toFixed(2));
+    alert(name + ", seu IMC atual é: " + imc.toFixed(2));
   };
 
   return (
     <View style={style.app}>
       <Text style={style.title}>
-        IMC
+        IMC Calculator
       </Text>
+
+      <TextInput style={style.campo} placeholder={"Name..."} keyboardType="deafult" placeholderTextColor="#B0B0B0" value={name} onChangeText={setName}/>
 
       <TextInput style={style.campo} placeholder={"Weight..."} keyboardType="numeric" placeholderTextColor="#B0B0B0" value={weight} onChangeText={setWeight}/>
 
@@ -35,9 +37,11 @@ export default function App() {
 
 const style = StyleSheet.create({
   title: {
-    fontSize: 50,
+    fontSize: 40,
     color: '#80EF80',
-    fontWeight: "bold"
+    fontWeight: "bold",
+    marginBottom: 10
+
   },
   result: {
     fontSize: 75,
