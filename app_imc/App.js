@@ -3,25 +3,32 @@ import { View, Text, StyleSheet, Button, TextInput } from 'react-native';
 import {useState} from "react";
 
 export default function App() {
-  const [weight, setWeight] = useState();
-  const [height, setHeight] = useState();
-  const [name, setName] = useState();
+  const [weight, setWeight] = useState("");
+  const [height, setHeight] = useState("");
+  const [name, setName] = useState("");
   var imc = weight / (height * height);
 
   const IMCcalculate = () => {
   const imc = Number(weight) / (Number(height) * Number(height));
     let classification;
-    if (imc < 18.5) {
-      classification = "Abaixo do peso";
-    } else if (imc > 18.5 && imc < 25) {
-      classification = "Peso normal";
-    } else if (imc > 25 && imc < 30) {
-      classification = "Sobrepeso";
-    } else if (imc > 30) {
-      classification = "Obesidade";
+
+    if (!name || !weight || !height) {
+      alert("Digite valores válidos!");
+      return;
     }
 
-    alert(name + ", seu IMC atual é: " + imc.toFixed(2) + "\n" + "Sua classificação é: " + classification);
+    else{
+      if (imc < 18.5) {
+        classification = "Abaixo do peso";
+      } else if (imc < 25) {
+        classification = "Peso normal";
+      } else if (imc < 30) {
+        classification = "Sobrepeso";
+      } else {
+        classification = "Obesidade";
+      }
+      alert(name + ", seu IMC atual é: " + imc.toFixed(2) + "\n" + "Sua classificação é: " + classification);
+    }
   };
   const clearInputs = () => {
     setName("");
