@@ -50,6 +50,8 @@ export default function App() {
       <Button title="Clean" color="red" onPress={clearInputs}>
       </Button>
 
+      <Text> </Text>
+      
       <Button title="calculate" color="green" onPress={IMCcalculate}>
       </Button>
 
