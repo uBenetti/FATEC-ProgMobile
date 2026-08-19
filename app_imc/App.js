@@ -9,13 +9,36 @@ export default function App() {
   var imc = weight / (height * height);
 
   const IMCcalculate = () => {
-    alert(name + ", seu IMC atual é: " + imc.toFixed(2));
+  const imc = Number(weight) / (Number(height) * Number(height));
+    let classification;
+    if (imc < 18.5) {
+      classification = "Abaixo do peso";
+    } else if (imc > 18.5 && imc < 25) {
+      classification = "Peso normal";
+    } else if (imc > 25 && imc < 30) {
+      classification = "Sobrepeso";
+    } else if (imc > 30) {
+      classification = "Obesidade";
+    }
+
+    alert(name + ", seu IMC atual é: " + imc.toFixed(2) + "\n" + "Sua classificação é: " + classification);
+  };
+  const clearInputs = () => {
+    setName("");
+    setWeight("");
+    setHeight("");
   };
 
   return (
     <View style={style.app}>
+      <Text style={style.name}>
+        Pedro Benetti
+      </Text>
       <Text style={style.title}>
         IMC Calculator
+      </Text>
+      <Text style={style.desc}>
+        Put your infos to calculate your IMC
       </Text>
 
       <TextInput style={style.campo} placeholder={"Name..."} keyboardType="deafult" placeholderTextColor="#B0B0B0" value={name} onChangeText={setName}/>
@@ -24,8 +47,10 @@ export default function App() {
 
       <TextInput style={style.campo} placeholder={"height..."} keyboardType="numeric" placeholderTextColor="#B0B0B0" value={height} onChangeText={setHeight}/>
 
-      <Button title="calculate" color="red" onPress={IMCcalculate}>
-      
+      <Button title="Clean" color="red" onPress={clearInputs}>
+      </Button>
+
+      <Button title="calculate" color="green" onPress={IMCcalculate}>
       </Button>
 
       <Text style={style.result}>
@@ -36,12 +61,20 @@ export default function App() {
 }
 
 const style = StyleSheet.create({
+  name:{
+    fontSize: 20,
+    color: '#FFFFFF',
+    fontWeight: "bold"
+  },
+  desc:{
+    fontSize: 15,
+    color: '#00000',
+    marginBottom: 20
+  },
   title: {
     fontSize: 40,
     color: '#80EF80',
     fontWeight: "bold",
-    marginBottom: 10
-
   },
   result: {
     fontSize: 75,
